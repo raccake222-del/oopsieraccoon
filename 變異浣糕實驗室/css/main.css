@@ -697,8 +697,9 @@ audio {
     width: 100vw;
     height: 100vh;
     background-image: url(../img/封面.gif);
-    background-position: center;
-    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
   }
   #home .title-button {
     position: absolute;
