@@ -818,6 +818,7 @@ audio {
     height: 100px;
     color: #ffffff;
     padding-top: 10px;
+    text-shadow: #1d658f 0px 0px 10px;
     margin: 0 10%;
     top: 58%;
     z-index: 12;
@@ -863,8 +864,9 @@ audio {
     padding: 10px 22%;
     color: white;
     justify-content: space-between;
+    text-shadow: #1d658f 0px 0px 10px;
     text-align: center;
-    font-size: 16px;
+    font-size: 14px;
     z-index: 30;
     margin: 0 0.5% 5px 0.5%;
   }
